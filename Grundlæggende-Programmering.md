@@ -1,2 +1,2 @@
-##Loops og Arrays
-##Forskellige variabler
+## Loops og arrays
+## Variabler
