@@ -1,4 +1,3 @@
-# Refleksion-H1
 **Den her Wiki handler om alt det jeg har haft om i hovedforløbet. Og i den her wiki kommer til at bestå af alle de vigtigste informationer, som jeg synes var relevant og vigtig for den forståelse af programmering og teknologi jeg har i dag.**
 # HovedForløb Emner 
 Her er alle Emner jeg som programmør fra EUX har haft.
