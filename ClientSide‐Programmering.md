@@ -2,4 +2,4 @@
 
 ## CSS
 
-# JavaScript
+## JavaScript
