@@ -10,7 +10,7 @@ public int Number {get; set;} //property
     Console.WriteLine("Hello");
   }
 }
-//I en anden fil
+//I en anden .cs fil
 class Program
 {
   static void Main(string[] args)
