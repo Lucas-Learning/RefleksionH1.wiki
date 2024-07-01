@@ -1,5 +1,7 @@
-## Klasser og Instancer
-Klasser kan blive set som en blueprint, hvor alle properties, og fiels og methods bliver opretede. Klasser kan have access modifiers som public, internal og private. Der er også noget der hedder abstract klasser og interfaces. Klasser har noget der hedder en constructor, som bliver kaldt være gang den bestemt klasse bliver instanceret. En instance er når man kalder på en bestemt klasse i en anden klasse `Person p = new Person();` Det er syntaxen for koden, som man skal skrive hvis man vil instancer en klasse. Klasser er en af de basele koncepter til objekt orienteret programmering, og det vigtig at man for en god fortåelse af, hvordan de virker.
+## Klasser, Instancer og Typer
+Klasser kan blive set som en blueprint, hvor alle properties, og fiels og methods bliver opretede. Klasser kan have access modifiers som public, internal og private. Der er også noget der hedder abstract klasser og interfaces. Klasser og interfaces er også det man kalder for reference typer.  
+En value type er når den type holder noget data indfor sit egen memory rum.Vi kan tage int i = 100; som eksempel. Systemet vil gem 100 i det memory rum der er blevet lavet til variablen i.Det vil sige at variablerne af disse typer vil indhold værdier direkte. Det vil være sådan noget som int, byte, double, long, osv.
+Klasser har noget der hedder en constructor, som bliver kaldt være gang den bestemt klasse bliver instanceret. En instance er når man kalder på en bestemt klasse i en anden klasse `Person p = new Person();` Det er syntaxen for koden, som man skal skrive hvis man vil instancer en klasse. Klasser er en af de basele koncepter til objekt orienteret programmering, og det vigtig at man for en god fortåelse af, hvordan de virker.
 ```C#
 internal class Person // class
 {
